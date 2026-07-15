@@ -1,0 +1,92 @@
+[
+  {
+    "policy": "P1 Always Local",
+    "accuracy": "16/20 (80%)",
+    "acc_val": 0.8,
+    "fw_tokens": 0,
+    "avg_latency_s": 4.38,
+    "escalations": 0,
+    "complexity": "1 model, 0 rules",
+    "rules": "never escalate"
+  },
+  {
+    "policy": "P1b Always Local (raw prompt)",
+    "accuracy": "17/20 (85%)",
+    "acc_val": 0.85,
+    "fw_tokens": 0,
+    "avg_latency_s": 9.76,
+    "escalations": 0,
+    "complexity": "1 model, 0 rules",
+    "rules": "never escalate, no conf wrapper"
+  },
+  {
+    "policy": "P2 Always DeepSeek",
+    "accuracy": "20/20 (100%)",
+    "acc_val": 1.0,
+    "fw_tokens": 3152,
+    "avg_latency_s": 2.28,
+    "escalations": 20,
+    "complexity": "1 model, 0 rules",
+    "rules": "always escalate to deepseek"
+  },
+  {
+    "policy": "P3 Local->DeepSeek conf<9",
+    "accuracy": "16/20 (80%)",
+    "acc_val": 0.8,
+    "fw_tokens": 641,
+    "avg_latency_s": 4.87,
+    "escalations": 2,
+    "complexity": "2 models, 1 rule",
+    "rules": "escalate if local confidence < 9"
+  },
+  {
+    "policy": "P3 Local->DeepSeek conf<10",
+    "accuracy": "16/20 (80%)",
+    "acc_val": 0.8,
+    "fw_tokens": 1060,
+    "avg_latency_s": 5.16,
+    "escalations": 5,
+    "complexity": "2 models, 1 rule",
+    "rules": "escalate if local confidence < 10"
+  },
+  {
+    "policy": "P3 Local->DeepSeek conf<11",
+    "accuracy": "20/20 (100%)",
+    "acc_val": 1.0,
+    "fw_tokens": 3152,
+    "avg_latency_s": 6.66,
+    "escalations": 20,
+    "complexity": "2 models, 1 rule",
+    "rules": "escalate if local confidence < 11"
+  },
+  {
+    "policy": "P4 Local->DeepSeek by category",
+    "accuracy": "17/20 (85%)",
+    "acc_val": 0.85,
+    "fw_tokens": 1118,
+    "avg_latency_s": 4.02,
+    "escalations": 9,
+    "complexity": "2 models, 1 rule",
+    "rules": "escalate categories ['coding', 'math', 'reasoning'] to deepseek"
+  },
+  {
+    "policy": "P4b Category, raw local prompt",
+    "accuracy": "20/20 (100%)",
+    "acc_val": 1.0,
+    "fw_tokens": 1118,
+    "avg_latency_s": 9.95,
+    "escalations": 9,
+    "complexity": "2 models, 1 rule",
+    "rules": "category escalate + raw local prompt"
+  },
+  {
+    "policy": "P5 Current router (conf<7 -> gpt-oss)",
+    "accuracy": "16/20 (80%)",
+    "acc_val": 0.8,
+    "fw_tokens": 0,
+    "avg_latency_s": 4.38,
+    "escalations": 0,
+    "complexity": "2 models, 1 rule",
+    "rules": "current deployed config"
+  }
+]

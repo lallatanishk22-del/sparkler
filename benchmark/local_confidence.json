@@ -1,0 +1,182 @@
+[
+  {
+    "task_id": "math1",
+    "category": "math",
+    "confidence": 10,
+    "correct": false,
+    "local_tokens": 235,
+    "local_latency_s": 9.046,
+    "answer": "34167"
+  },
+  {
+    "task_id": "math2",
+    "category": "math",
+    "confidence": 9,
+    "correct": true,
+    "local_tokens": 239,
+    "local_latency_s": 2.203,
+    "answer": "125250"
+  },
+  {
+    "task_id": "math3",
+    "category": "math",
+    "confidence": 9,
+    "correct": true,
+    "local_tokens": 241,
+    "local_latency_s": 2.09,
+    "answer": "80"
+  },
+  {
+    "task_id": "reasoning1",
+    "category": "reasoning",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 237,
+    "local_latency_s": 1.826,
+    "answer": "Yes"
+  },
+  {
+    "task_id": "reasoning2",
+    "category": "reasoning",
+    "confidence": 9,
+    "correct": true,
+    "local_tokens": 254,
+    "local_latency_s": 2.027,
+    "answer": "5"
+  },
+  {
+    "task_id": "reasoning3",
+    "category": "reasoning",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 238,
+    "local_latency_s": 1.814,
+    "answer": "No"
+  },
+  {
+    "task_id": "coding1",
+    "category": "coding",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 232,
+    "local_latency_s": 1.812,
+    "answer": "9"
+  },
+  {
+    "task_id": "coding2",
+    "category": "coding",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 245,
+    "local_latency_s": 2.273,
+    "answer": "10"
+  },
+  {
+    "task_id": "coding3",
+    "category": "coding",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 247,
+    "local_latency_s": 2.12,
+    "answer": "False"
+  },
+  {
+    "task_id": "extraction1",
+    "category": "extraction",
+    "confidence": 10,
+    "correct": false,
+    "local_tokens": 262,
+    "local_latency_s": 3.115,
+    "answer": "{'name': 'John', 'age': '34'}"
+  },
+  {
+    "task_id": "extraction2",
+    "category": "extraction",
+    "confidence": 10,
+    "correct": false,
+    "local_tokens": 253,
+    "local_latency_s": 2.928,
+    "answer": "Please contact support at help@example.com for assistance."
+  },
+  {
+    "task_id": "extraction3",
+    "category": "extraction",
+    "confidence": 10,
+    "correct": false,
+    "local_tokens": 266,
+    "local_latency_s": 3.324,
+    "answer": "{'date': '2026-03-05'}"
+  },
+  {
+    "task_id": "summarization1",
+    "category": "summarization",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 280,
+    "local_latency_s": 4.669,
+    "answer": "The city council approved a new budget allocating funds for ten new electric buses and the renovation of three subway stations over the next two years."
+  },
+  {
+    "task_id": "summarization2",
+    "category": "summarization",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 281,
+    "local_latency_s": 4.604,
+    "answer": "A new frog species from the Amazon can adjust its skin color based on humidity, a unique ability not seen in other amphibians."
+  },
+  {
+    "task_id": "classification1",
+    "category": "classification",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 243,
+    "local_latency_s": 2.096,
+    "answer": "positive"
+  },
+  {
+    "task_id": "classification2",
+    "category": "classification",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 257,
+    "local_latency_s": 2.134,
+    "answer": "spam"
+  },
+  {
+    "task_id": "classification3",
+    "category": "classification",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 239,
+    "local_latency_s": 1.831,
+    "answer": "command"
+  },
+  {
+    "task_id": "planning1",
+    "category": "planning",
+    "confidence": 8,
+    "correct": true,
+    "local_tokens": 287,
+    "local_latency_s": 7.457,
+    "answer": "1. Set up a read replica of the production database. \n2. Once the replica is in sync, gradually shift read operations to it using a load balancer or database settings. \n3. During a maintenance window,"
+  },
+  {
+    "task_id": "planning2",
+    "category": "planning",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 445,
+    "local_latency_s": 23.49,
+    "answer": "Here is a simple 3-step plan to on-board a new software engineer during their first week:\n\n1. **Introduction and Setup:** Introduce the new hire to the team, provide an overview of the project structu"
+  },
+  {
+    "task_id": "planning3",
+    "category": "planning",
+    "confidence": 8,
+    "correct": true,
+    "local_tokens": 277,
+    "local_latency_s": 6.802,
+    "answer": "First, analyze the webpage's performance using browser developer tools or third-party services like Google PageSpeed Insights. Second, optimize images and other assets by reducing their file sizes wit"
+  }
+]

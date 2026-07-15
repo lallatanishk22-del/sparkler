@@ -1,0 +1,215 @@
+{
+  "leaderboard": [
+    {
+      "model": "accounts/fireworks/models/deepseek-v4-pro",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 1.0,
+      "failure_rate": 0.0,
+      "avg_latency_s": 2.278,
+      "avg_ttft_s": 1.005,
+      "avg_tokens": 157.6,
+      "total_tokens": 3152,
+      "estimated_cost_usd": 0.002836,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 1.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 1.0
+      }
+    },
+    {
+      "model": "accounts/fireworks/models/gpt-oss-120b",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 1.0,
+      "failure_rate": 0.0,
+      "avg_latency_s": 1.28,
+      "avg_ttft_s": 0.854,
+      "avg_tokens": 171.2,
+      "total_tokens": 3424,
+      "estimated_cost_usd": 0.000343,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 1.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 1.0
+      }
+    },
+    {
+      "model": "accounts/fireworks/models/kimi-k2p6",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 0.9,
+      "failure_rate": 0.0,
+      "avg_latency_s": 2.325,
+      "avg_ttft_s": 1.04,
+      "avg_tokens": 225.5,
+      "total_tokens": 4510,
+      "estimated_cost_usd": 0.001353,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 1.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 0.333
+      }
+    },
+    {
+      "model": "qwen2.5:7b",
+      "kind": "local",
+      "n_tasks": 20,
+      "accuracy": 0.85,
+      "failure_rate": 0.0,
+      "avg_latency_s": 9.756,
+      "avg_ttft_s": 1.045,
+      "avg_tokens": 130.0,
+      "total_tokens": 2600,
+      "estimated_cost_usd": 0.0,
+      "category_accuracy": {
+        "math": 0.667,
+        "reasoning": 0.667,
+        "coding": 0.667,
+        "extraction": 1.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 1.0
+      }
+    },
+    {
+      "model": "lfm2.5-64k:latest",
+      "kind": "local",
+      "n_tasks": 20,
+      "accuracy": 0.85,
+      "failure_rate": 0.0,
+      "avg_latency_s": 7.941,
+      "avg_ttft_s": 2.324,
+      "avg_tokens": 221.7,
+      "total_tokens": 4433,
+      "estimated_cost_usd": 0.0,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 0.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 1.0
+      }
+    },
+    {
+      "model": "lfm2.5:latest",
+      "kind": "local",
+      "n_tasks": 20,
+      "accuracy": 0.85,
+      "failure_rate": 0.0,
+      "avg_latency_s": 7.819,
+      "avg_ttft_s": 2.29,
+      "avg_tokens": 222.7,
+      "total_tokens": 4454,
+      "estimated_cost_usd": 0.0,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 0.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 1.0
+      }
+    },
+    {
+      "model": "accounts/fireworks/models/glm-5p2",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 0.85,
+      "failure_rate": 0.0,
+      "avg_latency_s": 4.989,
+      "avg_ttft_s": 1.586,
+      "avg_tokens": 246.4,
+      "total_tokens": 4929,
+      "estimated_cost_usd": 0.002958,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 1.0,
+        "summarization": 1.0,
+        "classification": 1.0,
+        "planning": 0.0
+      }
+    },
+    {
+      "model": "accounts/fireworks/models/glm-5p1",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 0.8,
+      "failure_rate": 0.0,
+      "avg_latency_s": 6.013,
+      "avg_ttft_s": 1.844,
+      "avg_tokens": 266.4,
+      "total_tokens": 5328,
+      "estimated_cost_usd": 0.00213,
+      "category_accuracy": {
+        "math": 1.0,
+        "reasoning": 1.0,
+        "coding": 1.0,
+        "extraction": 1.0,
+        "summarization": 0.5,
+        "classification": 1.0,
+        "planning": 0.0
+      }
+    },
+    {
+      "model": "accounts/fireworks/models/kimi-k2p5",
+      "kind": "fireworks",
+      "n_tasks": 20,
+      "accuracy": 0.0,
+      "failure_rate": 1.0,
+      "avg_latency_s": 0.227,
+      "avg_ttft_s": null,
+      "avg_tokens": 0,
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "category_accuracy": {
+        "math": 0.0,
+        "reasoning": 0.0,
+        "coding": 0.0,
+        "extraction": 0.0,
+        "summarization": 0.0,
+        "classification": 0.0,
+        "planning": 0.0
+      }
+    }
+  ],
+  "dominated": [
+    [
+      "accounts/fireworks/models/gpt-oss-120b",
+      "accounts/fireworks/models/deepseek-v4-pro"
+    ],
+    [
+      "accounts/fireworks/models/kimi-k2p6",
+      "accounts/fireworks/models/deepseek-v4-pro"
+    ],
+    [
+      "accounts/fireworks/models/glm-5p2",
+      "accounts/fireworks/models/deepseek-v4-pro"
+    ],
+    [
+      "accounts/fireworks/models/glm-5p1",
+      "accounts/fireworks/models/deepseek-v4-pro"
+    ],
+    [
+      "accounts/fireworks/models/kimi-k2p5",
+      "accounts/fireworks/models/deepseek-v4-pro"
+    ]
+  ]
+}

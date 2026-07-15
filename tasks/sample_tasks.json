@@ -1,0 +1,17 @@
+[
+  {
+    "id": "t1",
+    "prompt": "What is the capital of France?",
+    "expected_contains": "Paris"
+  },
+  {
+    "id": "t2",
+    "prompt": "What is 17 * 24?",
+    "expected_contains": "408"
+  },
+  {
+    "id": "t3",
+    "prompt": "Write a one-sentence summary of what a binary search tree is.",
+    "expected_contains": "tree"
+  }
+]

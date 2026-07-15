@@ -1,0 +1,28 @@
+[
+  {"id": "math1", "category": "math", "prompt": "What is 137 * 249? Answer with only the number.", "scoring_method": "exact", "expected": "34113"},
+  {"id": "math2", "category": "math", "prompt": "What is the sum of all integers from 1 to 500? Answer with only the number.", "scoring_method": "exact", "expected": "125250"},
+  {"id": "math3", "category": "math", "prompt": "A train travels 60 miles in 45 minutes. What is its speed in miles per hour? Answer with only the number.", "scoring_method": "exact", "expected": "80"},
+
+  {"id": "reasoning1", "category": "reasoning", "prompt": "Alice is older than Bob. Bob is older than Carol. Is Alice older than Carol? Answer yes or no only.", "scoring_method": "contains", "expected": "yes"},
+  {"id": "reasoning2", "category": "reasoning", "prompt": "A bat and a ball cost $1.10 total. The bat costs $1.00 more than the ball. How much does the ball cost, in cents? Answer with only the number.", "scoring_method": "exact", "expected": "5"},
+  {"id": "reasoning3", "category": "reasoning", "prompt": "All cats are animals. Some animals are pets. Can we conclude that all cats are pets? Answer yes or no only.", "scoring_method": "contains", "expected": "no"},
+
+  {"id": "coding1", "category": "coding", "prompt": "In Python, what does print(len('hackathon')) output? Answer with only the number.", "scoring_method": "exact", "expected": "9"},
+  {"id": "coding2", "category": "coding", "prompt": "In Python: x = [1,2,3]; x.append(4); print(sum(x)). What is printed? Answer with only the number.", "scoring_method": "exact", "expected": "10"},
+  {"id": "coding3", "category": "coding", "prompt": "In Python, if is_even(n) returns True when n is even and False otherwise, what does is_even(7) return? Answer with only True or False.", "scoring_method": "exact", "expected": "False"},
+
+  {"id": "extraction1", "category": "extraction", "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"John is 34 years old and lives in Boston.\" Respond with only the JSON object.", "scoring_method": "json_fields", "expected": {"name": "John", "age": 34}},
+  {"id": "extraction2", "category": "extraction", "prompt": "Extract the email address from this text as JSON with key \"email\": \"Please contact support at help@example.com for assistance.\" Respond with only the JSON object.", "scoring_method": "json_fields", "expected": {"email": "help@example.com"}},
+  {"id": "extraction3", "category": "extraction", "prompt": "Extract the date from this sentence as JSON with key \"date\" in YYYY-MM-DD format: \"The meeting is on March 5, 2026.\" Respond with only the JSON object.", "scoring_method": "json_fields", "expected": {"date": "2026-03-05"}},
+
+  {"id": "summarization1", "category": "summarization", "prompt": "Summarize in one sentence: \"The city council voted yesterday to approve a new budget for public transportation, allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.\"", "scoring_method": "judge"},
+  {"id": "summarization2", "category": "summarization", "prompt": "Summarize in one sentence: \"Researchers found that a newly discovered species of frog in the Amazon rainforest can change the pattern of its skin color depending on humidity levels, a trait not previously observed in amphibians.\"", "scoring_method": "judge"},
+
+  {"id": "classification1", "category": "classification", "prompt": "Classify the sentiment of this text as positive, negative, or neutral. Answer with only one word.\nText: \"I absolutely loved this movie!\"", "scoring_method": "contains", "expected": "positive"},
+  {"id": "classification2", "category": "classification", "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Congratulations! You've won a $1000 gift card, click here to claim now!\"", "scoring_method": "contains", "expected": "spam"},
+  {"id": "classification3", "category": "classification", "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Close the door.\"", "scoring_method": "contains", "expected": "command"},
+
+  {"id": "planning1", "category": "planning", "prompt": "Give a 3-step plan to migrate a production database with zero downtime. Be brief.", "scoring_method": "judge"},
+  {"id": "planning2", "category": "planning", "prompt": "Outline a simple 3-step plan to onboard a new software engineer in their first week.", "scoring_method": "judge"},
+  {"id": "planning3", "category": "planning", "prompt": "Give a 3-step plan to debug a website that is loading slowly.", "scoring_method": "judge"}
+]

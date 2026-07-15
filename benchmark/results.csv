@@ -1,0 +1,481 @@
+model,kind,task_id,category,success,error,ttft_s,total_latency_s,prompt_tokens,completion_tokens,total_tokens,answer,correct,judge_score,json_valid,estimated_cost_usd
+qwen2.5:7b,local,math1,math,True,,5.712,6.262,47,6,53,34017,False,,,0.0
+qwen2.5:7b,local,math2,math,True,,0.722,1.434,51,7,58,125250,True,,,0.0
+qwen2.5:7b,local,math3,math,True,,1.049,1.23,57,3,60,80,True,,,0.0
+qwen2.5:7b,local,reasoning1,reasoning,True,,0.568,0.663,53,2,55,Yes,True,,,0.0
+qwen2.5:7b,local,reasoning2,reasoning,True,,1.027,1.181,71,3,74,10,False,,,0.0
+qwen2.5:7b,local,reasoning3,reasoning,True,,0.596,0.676,54,2,56,No,True,,,0.0
+qwen2.5:7b,local,coding1,coding,True,,0.506,0.711,48,3,51,10,False,,,0.0
+qwen2.5:7b,local,coding2,coding,True,,0.913,1.074,60,3,63,10,True,,,0.0
+qwen2.5:7b,local,coding3,coding,True,,0.855,0.921,63,2,65,False,True,,,0.0
+qwen2.5:7b,local,extraction1,extraction,True,,0.949,2.321,68,14,82,"{""name"": ""John"", ""age"": 34}",True,,True,0.0
+qwen2.5:7b,local,extraction2,extraction,True,,0.801,1.582,61,9,70,"{""email"": ""help@example.com""}",True,,True,0.0
+qwen2.5:7b,local,extraction3,extraction,True,,0.924,2.447,70,16,86,"{""date"": ""2026-03-05""}",True,,True,0.0
+qwen2.5:7b,local,summarization1,summarization,True,,0.873,3.524,71,28,99,The city council approved a new budget allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.,True,4,,0.0
+qwen2.5:7b,local,summarization2,summarization,True,,0.837,4.215,73,32,105,"A newly discovered frog species in the Amazon rainforest can adjust its skin color patterns based on humidity levels, a unique trait not seen in other amphibians.",True,5,,0.0
+qwen2.5:7b,local,classification1,classification,True,,1.004,1.092,59,2,61,Positive,True,,,0.0
+qwen2.5:7b,local,classification2,classification,True,,0.951,1.027,73,2,75,spam,True,,,0.0
+qwen2.5:7b,local,classification3,classification,True,,0.557,0.631,55,2,57,Command,True,,,0.0
+qwen2.5:7b,local,planning1,planning,True,,0.59,10.047,47,87,134,"1. **Create a Replica Database**: Set up an exact copy of the production database on a secondary server.
+2. **Synchronize Data Continuously**: Use tools like logical replication or binlog streaming to keep the replica up-to-date in real-time.
+3. **Failover and Swap**: Once fully synchronized, switch",True,5,,0.0
+qwen2.5:7b,local,planning2,planning,True,,0.689,76.903,47,569,616,"Onboarding a new software engineer effectively is crucial for their success and integration into the team. Here’s a simple three-step plan to ensure they hit the ground running during their first week:
+
+### Step 1: Orientation and Setup (Day 1)
+**Objective:** Familiarize the new hire with the compan",True,5,,0.0
+qwen2.5:7b,local,planning3,planning,True,,0.783,77.188,44,636,680,"Certainly! Debugging a slow-loading website can be approached systematically. Here's a three-step plan to identify and resolve the issues:
+
+### Step 1: Identify Performance Bottlenecks
+
+#### 1.1 Use Browser Developer Tools
+- **Open Developer Tools:** Access your browser’s developer tools (usually by",True,4,,0.0
+lfm2.5:latest,local,math1,math,True,,7.596,12.507,23,172,195,"<think>
+The user asks: ""What is 137 * 249? Answer with only the number.""
+
+We need to compute 137 * 249.
+
+Compute: 137 * 249 = ?
+
+Let's calculate:
+
+249 * 100 = 24,900
+249 * 30 = 7,470
+249 * 7 = 1,743
+
+Sum: 24,900 + 7,470 = 32,370; plus 1,743 = 34,113.
+
+Alternatively compute directly: 137*249 = (137*2",True,,,0.0
+lfm2.5:latest,local,math2,math,True,,0.576,7.044,29,215,244,"<think>
+The user asks: ""What is the sum of all integers from 1 to 500? Answer with only the number.""
+
+We need to compute sum = n(n+1)/2 for n=500 => 500*501/2 = 250*501 = 125250. So answer should be just that number, no extra text.
+
+Thus output: \boxed{125250}. Ensure no extra characters. Probably t",True,,,0.0
+lfm2.5:latest,local,math3,math,True,,0.657,2.976,35,85,120,"<think>
+We need to compute speed: distance = 60 miles, time = 45 minutes = 0.75 hours (since 45/60 = 3/4). Speed = distance / time = 60 miles / 0.75 hr = 80 mph. Answer with only the number: ""80"". So output \boxed{80}. Ensure no extra text.
+</think>
+\boxed{80}",True,,,0.0
+lfm2.5:latest,local,reasoning1,reasoning,True,,0.596,4.041,33,123,156,"<think>
+The user asks: ""Alice is older than Bob. Bob is older than Carol. Is Alice older than Carol? Answer yes or no only."" This is a straightforward logical deduction: If A > B and B > C, then by transitivity, A > C. So answer: Yes.
+
+We must respond with ""yes"" or ""no"" only, no extra text. The inst",True,,,0.0
+lfm2.5:latest,local,reasoning2,reasoning,True,,0.759,4.297,49,121,170,"<think>
+We need to solve: total cost = $1.10 (i.e., 110 cents). Bat costs $1.00 more than the ball. Let ball price = x cents. Then bat price = x + 100 cents. Sum: x + (x+100) = 110 => 2x + 100 = 110 => 2x = 10 => x = 5 cents. So answer is 5. The user says ""Answer with only the number."" So output \bo",True,,,0.0
+lfm2.5:latest,local,reasoning3,reasoning,True,,0.656,4.609,34,133,167,"<think>
+The user asks: ""All cats are animals. Some animals are pets. Can we conclude that all cats are pets? Answer yes or no only.""
+
+We need to answer with just ""yes"" or ""no"". The logical question: Given premises:
+
+1. All cats are animals.
+2. Some animals are pets.
+
+From these, can we infer that al",True,,,0.0
+lfm2.5:latest,local,coding1,coding,True,,0.588,5.108,29,151,180,"<think>
+The user asks: ""In Python, what does print(len('hackathon')) output? Answer with only the number.""
+
+We need to compute len('hackathon'). The string 'hackathon' has length 9 characters (h a c k a t h o n). So output is 9. They want answer with only the number, i.e., ""9"". No extra text.
+
+Thus ",True,,,0.0
+lfm2.5:latest,local,coding2,coding,True,,0.67,3.662,40,102,142,"<think>
+We need to answer: In Python: x = [1,2,3]; x.append(4); print(sum(x)). What is printed? The list initially [1,2,3], then append 4 => [1,2,3,4]. Sum is 1+2+3+4=10. So answer with only the number: 10.
+
+We must output just ""10"". No extra text. Ensure no formatting. Provide exactly that.
+</think",True,,,0.0
+lfm2.5:latest,local,coding3,coding,True,,0.672,3.36,43,94,137,"<think>
+The user asks: ""In Python, if is_even(n) returns True when n is even and False otherwise, what does is_even(7) return? Answer with only True or False.""
+
+We need to answer with just ""True"" or ""False"". Since 7 is odd, is_even(7) would return False. So answer: False.
+
+Thus final output: False (",True,,,0.0
+lfm2.5:latest,local,extraction1,extraction,True,,0.78,4.54,47,125,172,"<think>
+The user asks: ""Extract the name and age from this sentence as JSON with keys 'name' and 'age': 'John is 34 years old and lives in Boston.' Respond with only the JSON object.""
+
+We need to produce a JSON object with name: John, age: 34. The instruction says respond with only the JSON object. ",False,,False,0.0
+lfm2.5:latest,local,extraction2,extraction,True,,0.682,4.538,41,145,186,"<think>
+The user wants to extract the email address from a given text: ""Please contact support at help@example.com for assistance."" The email is ""help@example.com"". They want a JSON object with key ""email"": ""help@example.com"". And respond with only the JSON object, no extra commentary. So output:
+
+{",False,,False,0.0
+lfm2.5:latest,local,extraction3,extraction,True,,0.649,3.754,48,110,158,"<think>
+We need to extract the date from the sentence: ""The meeting is on March 5, 2026."" The date is March 5, 2026. Format as YYYY-MM-DD: 2026-03-05. Provide only the JSON object with key ""date"". So output:
+
+{
+  ""date"": ""2026-03-05""
+}
+
+No extra text. Ensure no extra spaces? Probably fine.
+
+Thus fin",False,,False,0.0
+lfm2.5:latest,local,summarization1,summarization,True,,0.723,5.923,53,175,228,"<think>
+User wants a summary in one sentence. The original: ""The city council voted yesterday to approve a new budget for public transportation, allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.""
+
+We need to condense into one sentence. P",True,4,,0.0
+lfm2.5:latest,local,summarization2,summarization,True,,7.08,11.227,52,136,188,"<think>
+The user asks: ""Summarize in one sentence: 'Researchers found that a newly discovered species of frog in the Amazon rainforest can change the pattern of its skin color depending on humidity levels, a trait not previously observed in amphibians.'""
+
+We need to produce a single sentence summari",True,5,,0.0
+lfm2.5:latest,local,classification1,classification,True,,7.133,8.792,39,61,100,"<think>
+The user asks: ""Classify the sentiment of this text as positive, negative, or neutral. Answer with only one word."" Text: ""I absolutely loved this movie!"" The sentiment is clearly positive. So answer with just ""positive"". No extra formatting. Provide that.
+</think>
+positive",True,,,0.0
+lfm2.5:latest,local,classification2,classification,True,,0.725,4.334,53,130,183,"<think>
+The user asks: ""Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'. Message: ..."". So we need to output either ""spam"" or ""not spam"". The message: ""Congratulations! You've won a $1000 gift card, click here to claim now!"" This is typical phishing/spam style: unsol",True,,,0.0
+lfm2.5:latest,local,classification3,classification,True,,0.714,2.938,35,75,110,"<think>
+The user asks: ""Classify this sentence as a question, statement, or command. Answer with only one word. Sentence: 'Close the door.'""
+
+We need to output a single word that classifies it: It's a command (imperative). So answer: ""Command"". That is one word.
+
+Thus final answer: Command.
+</think>",True,,,0.0
+lfm2.5:latest,local,planning1,planning,True,,0.605,11.336,28,381,409,"<think>
+The user asks: ""Give a 3-step plan to migrate a production database with zero downtime. Be brief.""
+
+We need to produce a concise three-step plan, presumably bullet points or numbered steps, brief. No extra commentary. No markdown unless requested. The instruction says no formatting unless ex",True,4,,0.0
+lfm2.5:latest,local,planning2,planning,True,,7.142,32.952,29,796,825,"<think>
+Okay, I need to outline a simple 3-step plan for onboarding a new software engineer in their first week. Let me start by thinking about what's important during the first week. Onboarding should help them get up to speed quickly, feel welcome, and start contributing.
+
+First step: Maybe someth",True,4,,0.0
+lfm2.5:latest,local,planning3,planning,True,,6.793,18.438,24,360,384,"<think>
+The user asks: ""Give a 3-step plan to debug a website that is loading slowly."" We need to produce a concise answer with three steps. No extra formatting unless requested. The instructions say no bold, etc. Provide plain text. Should be helpful. Possibly include steps like: 1) Analyze network",True,5,,0.0
+lfm2.5-64k:latest,local,math1,math,True,,7.128,10.578,23,128,151,"<think>
+The user asks: ""What is 137 * 249? Answer with only the number."" That's a straightforward multiplication. Compute 137 * 249.
+
+Compute: 137 * 200 = 27400; 137 * 40 = 5480; 137 * 9 = 1233. Sum: 27400 + 5480 = 32880; plus 1233 = 34113. So answer is 34113. Provide only the number, no extra text.",True,,,0.0
+lfm2.5-64k:latest,local,math2,math,True,,0.594,4.217,29,137,166,"<think>
+The user asks: ""What is the sum of all integers from 1 to 500? Answer with only the number.""
+
+We need to compute sum = n(n+1)/2 for n=500 => 500*501/2 = 250*501 = 125250. So answer should be just that number, no extra text.
+
+Thus output: \boxed{125250}. Ensure only the number? The instructio",True,,,0.0
+lfm2.5-64k:latest,local,math3,math,True,,0.604,3.865,35,121,156,"<think>
+The user asks: ""A train travels 60 miles in 45 minutes. What is its speed in miles per hour? Answer with only the number.""
+
+We need to compute speed = distance / time. Distance = 60 miles. Time = 45 minutes = 0.75 hours (since 45/60 = 0.75). So speed = 60 miles / 0.75 hours = 80 miles per ho",True,,,0.0
+lfm2.5-64k:latest,local,reasoning1,reasoning,True,,0.589,2.721,33,82,115,"<think>
+The user asks: ""Alice is older than Bob. Bob is older than Carol. Is Alice older than Carol? Answer yes or no only.""
+
+We need to answer with just ""yes"" or ""no"". The logical conclusion: If A > B and B > C, then by transitivity, A > C. So answer: Yes.
+
+Thus we output ""yes"".
+</think>
+yes",True,,,0.0
+lfm2.5-64k:latest,local,reasoning2,reasoning,True,,0.659,6.231,49,206,255,"<think>
+We need to solve: total cost = $1.10 (i.e., 110 cents). Bat costs $1.00 more than the ball. Let ball price = x cents, bat price = x + 100 cents. Then x + (x+100) = 110 => 2x + 100 = 110 => 2x = 10 => x = 5 cents. So answer: 5.
+
+The user says ""Answer with only the number."" So we output \boxed",True,,,0.0
+lfm2.5-64k:latest,local,reasoning3,reasoning,True,,0.605,5.181,34,174,208,"<think>
+The user asks: ""All cats are animals. Some animals are pets. Can we conclude that all cats are pets? Answer yes or no only.""
+
+We need to evaluate logical entailment. Given premises:
+
+1. All cats are animals. (∀x (Cat(x) → Animal(x)))
+2. Some animals are pets. (∃x (Animal(x) ∧ Pet(x)))
+
+Quest",True,,,0.0
+lfm2.5-64k:latest,local,coding1,coding,True,,0.549,5.022,29,163,192,"<think>
+The user asks: ""In Python, what does print(len('hackathon')) output? Answer with only the number.""
+
+We need to compute len('hackathon'). The string 'hackathon' has length 9 characters (h a c k a t h o n). So output is 9. They want answer with only the number, i.e., ""9"". No extra text.
+
+Thus ",True,,,0.0
+lfm2.5-64k:latest,local,coding2,coding,True,,0.646,2.916,40,83,123,"<think>
+We need to answer: In Python: x = [1,2,3]; x.append(4); print(sum(x)). What is printed? The list becomes [1,2,3,4], sum is 10. So answer should be ""10"". The instruction: Answer with only the number. So output just:
+
+10
+
+No extra text. Ensure no formatting.
+</think>
+10",True,,,0.0
+lfm2.5-64k:latest,local,coding3,coding,True,,0.703,2.939,43,86,129,"<think>
+The user asks: ""In Python, if is_even(n) returns True when n is even and False otherwise, what does is_even(7) return? Answer with only True or False.""
+
+We need to respond with just ""False"" (since 7 is odd). The instruction says answer with only True or False. So we output:
+
+False
+
+No extra ",True,,,0.0
+lfm2.5-64k:latest,local,extraction1,extraction,True,,0.663,3.875,47,121,168,"<think>
+The user asks: ""Extract the name and age from this sentence as JSON with keys 'name' and 'age': 'John is 34 years old and lives in Boston.' Respond with only the JSON object.""
+
+We need to produce a JSON object: {""name"": ""John"", ""age"": 34}. No extra text. Ensure no extra spaces? Typically it'",False,,False,0.0
+lfm2.5-64k:latest,local,extraction2,extraction,True,,0.633,3.955,41,126,167,"<think>
+The user wants to extract the email address from a given text: ""Please contact support at help@example.com for assistance."" The email is ""help@example.com"". They want a JSON object with key ""email"": ""help@example.com"". And respond with only the JSON object.
+
+Thus output:
+
+{
+  ""email"": ""help@",False,,False,0.0
+lfm2.5-64k:latest,local,extraction3,extraction,True,,0.674,4.076,48,129,177,"<think>
+We need to extract the date from the sentence: ""The meeting is on March 5, 2026."" The date is March 5, 2026. Format as YYYY-MM-DD: 2026-03-05. Return only the JSON object with key ""date"". So output:
+
+{
+  ""date"": ""2026-03-05""
+}
+
+No extra text. Ensure no formatting like code fences? The instru",False,,False,0.0
+lfm2.5-64k:latest,local,summarization1,summarization,True,,0.827,6.846,53,210,263,"<think>
+User wants a summary in one sentence. The original: ""The city council voted yesterday to approve a new budget for public transportation, allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.""
+
+We need to produce a single sentence sum",True,4,,0.0
+lfm2.5-64k:latest,local,summarization2,summarization,True,,8.148,13.612,52,146,198,"<think>
+The user asks: ""Summarize in one sentence: 'Researchers found that a newly discovered species of frog ...'"" So we need to produce a single sentence summarizing that. No extra commentary. Must be concise. Provide one sentence.
+
+We can say: ""Researchers have discovered that a new Amazonian fro",True,4,,0.0
+lfm2.5-64k:latest,local,classification1,classification,True,,7.006,9.39,39,71,110,"<think>
+The user asks: ""Classify the sentiment of this text as positive, negative, or neutral. Answer with only one word."" Text: ""I absolutely loved this movie!"" The sentiment is clearly positive. So answer: Positive. Must be only one word. No extra commentary. So output:
+
+Positive
+
+That's it.
+</thi",True,,,0.0
+lfm2.5-64k:latest,local,classification2,classification,True,,0.801,4.744,53,123,176,"<think>
+The user asks: ""Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'. Message: ...""
+
+We need to determine if the given message is spam. The message: ""Congratulations! You've won a $1000 gift card, click here to claim now!"" This looks like typical phishing or promo",True,,,0.0
+lfm2.5-64k:latest,local,classification3,classification,True,,0.787,3.251,35,75,110,"<think>
+The user asks: ""Classify this sentence as a question, statement, or command. Answer with only one word. Sentence: 'Close the door.'""
+
+We need to output just one word that classifies it: It's a command (imperative). So answer: ""Command"". That is one word.
+
+Thus final answer: Command.
+</think>",True,,,0.0
+lfm2.5-64k:latest,local,planning1,planning,True,,0.621,11.319,28,307,335,"<think>
+The user asks: ""Give a 3-step plan to migrate a production database with zero downtime. Be brief."" So we need to provide three steps, concise. No extra fluff. Provide bullet points or numbered list.
+
+We should ensure it's clear and short. Possibly include steps like: 1) Set up replication/du",True,4,,0.0
+lfm2.5-64k:latest,local,planning2,planning,True,,7.244,36.673,29,824,853,"<think>
+Okay, I need to outline a simple 3-step plan for onboarding a new software engineer in their first week. Let me start by thinking about what's important during the first week. Onboarding should help them get up to speed quickly, feel welcome, and understand their role.
+
+First step: Maybe som",True,4,,0.0
+lfm2.5-64k:latest,local,planning3,planning,True,,7.003,17.413,24,357,381,"<think>
+The user asks: ""Give a 3-step plan to debug a website that is loading slowly."" They want a concise answer, presumably steps. No extra formatting unless requested. The system says no markdown unless asked. So we should give plain text, maybe numbered list but without markdown? Could be ""1. Id",True,4,,0.0
+accounts/fireworks/models/gpt-oss-120b,fireworks,math1,math,True,,0.834,0.893,86,30,116,34113,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,math2,math,True,,0.523,0.695,92,29,121,125250,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,math3,math,True,,0.675,0.741,98,35,133,80,True,,,1.3e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,reasoning1,reasoning,True,,0.547,0.548,96,15,111,Yes,True,,,1.1e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,reasoning2,reasoning,True,,0.612,0.772,112,67,179,5,True,,,1.8e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,reasoning3,reasoning,True,,1.066,1.23,97,26,123,No,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,coding1,coding,True,,1.063,1.22,91,24,115,9,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,coding2,coding,True,,1.07,1.194,103,37,140,10,True,,,1.4e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,coding3,coding,True,,0.59,0.769,106,22,128,False,True,,,1.3e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,extraction1,extraction,True,,0.739,0.951,110,31,141,"{
+  ""name"": ""John"",
+  ""age"": 34
+}",True,,True,1.4e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,extraction2,extraction,True,,0.606,0.8,104,25,129,"{
+  ""email"": ""help@example.com""
+}",True,,True,1.3e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,extraction3,extraction,True,,1.133,1.224,111,33,144,"{""date"":""2026-03-05""}",True,,True,1.4e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,summarization1,summarization,True,,0.625,0.765,114,45,159,The city council approved a new public‑transportation budget that will fund ten electric buses and refurbish three subway stations within the next two years.,True,4,,1.6e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,summarization2,summarization,True,,1.045,1.253,115,37,152,A newly discovered Amazon frog can alter its skin pattern in response to humidity—a previously unknown amphibian ability.,True,5,,1.5e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,classification1,classification,True,,0.526,0.578,102,17,119,positive,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,classification2,classification,True,,1.106,1.107,113,16,129,spam,True,,,1.3e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,classification3,classification,True,,0.611,0.639,98,20,118,Command,True,,,1.2e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,planning1,planning,True,,1.874,4.692,90,300,390,"**Step 1 – Add a Replication Layer (Live Sync)**  
+- Set up a replica of the production DB on the target platform (e.g., streaming replication, logical replication, or change‑data‑capture pipeline).  
+- Enable binary/log‑based replication so every write on the primary is instantly mirrored to the re",True,5,,3.9e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,planning2,planning,True,,0.638,2.575,90,300,390,"**Simple 3‑Step Onboarding Plan – Week 1**
+
+| Step | Goal | Actions (Day‑by‑Day) | Owner / Resources |
+|------|------|----------------------|-------------------|
+| **1️⃣ Set the Foundations**<br>*Get the engineer connected, informed, and comfortable.* | • Access to all tools & systems.<br>• Clear pi",True,4,,3.9e-05
+accounts/fireworks/models/gpt-oss-120b,fireworks,planning3,planning,True,,1.203,2.952,87,300,387,"**3‑Step Plan to Debug a Slow‑Loading Website**
+
+---
+
+### Step 1 – Measure & Identify the Bottleneck  
+**Goal:** Pinpoint where the slowdown is happening (network, server, front‑end, or third‑party services).
+
+| Action | Tools / How‑to |
+|--------|----------------|
+| **Capture performance metrics** ",True,4,,3.9e-05
+accounts/fireworks/models/glm-5p1,fireworks,math1,math,True,,2.525,5.749,20,300,320,"1.  Identify the core request: Calculate 137 * 249.
+2.  Identify the constraint: Answer with *only* the number.
+3.  Perform the multiplication:
+    *   137 * 249
+    *   Break it down: 137 * (250 - 1)
+    *   137 * 250 = 137 * 1000 / 4 = 137000 / 4
+    *   137000 / 4: 136000 / 4 = 34000, 1000 / 4 = ",True,,,0.000128
+accounts/fireworks/models/glm-5p1,fireworks,math2,math,True,,3.035,10.155,25,226,251,125250,True,,,0.0001
+accounts/fireworks/models/glm-5p1,fireworks,math3,math,True,,1.069,5.616,31,280,311,80,True,,,0.000124
+accounts/fireworks/models/glm-5p1,fireworks,reasoning1,reasoning,True,,1.801,3.199,29,111,140,yes,True,,,5.6e-05
+accounts/fireworks/models/glm-5p1,fireworks,reasoning2,reasoning,True,,1.057,11.699,45,289,334,5,True,,,0.000134
+accounts/fireworks/models/glm-5p1,fireworks,reasoning3,reasoning,True,,1.338,3.516,30,191,221,No,True,,,8.8e-05
+accounts/fireworks/models/glm-5p1,fireworks,coding1,coding,True,,3.591,6.085,24,155,179,9,True,,,7.2e-05
+accounts/fireworks/models/glm-5p1,fireworks,coding2,coding,True,,1.665,10.061,36,192,228,10,True,,,9.1e-05
+accounts/fireworks/models/glm-5p1,fireworks,coding3,coding,True,,2.153,3.076,39,114,153,False,True,,,6.1e-05
+accounts/fireworks/models/glm-5p1,fireworks,extraction1,extraction,True,,0.709,3.634,43,260,303,"{
+  ""name"": ""John"",
+  ""age"": 34
+}",True,,True,0.000121
+accounts/fireworks/models/glm-5p1,fireworks,extraction2,extraction,True,,2.913,4.562,37,213,250,"{""email"":""help@example.com""}",True,,True,0.0001
+accounts/fireworks/models/glm-5p1,fireworks,extraction3,extraction,True,,0.845,4.743,44,296,340,"{
+  ""date"": ""2026-03-05""
+}",True,,True,0.000136
+accounts/fireworks/models/glm-5p1,fireworks,summarization1,summarization,True,,2.038,5.836,47,300,347,"1.  **Analyze the original text:**
+    *   *Subject:* The city council
+    *   *Action:* voted yesterday to approve a new budget for public transportation
+    *   *Details:* allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.
+
+2.  **Identi",False,3,,0.000139
+accounts/fireworks/models/glm-5p1,fireworks,summarization2,summarization,True,,1.619,4.649,49,300,349,"1.  **Analyze the Request:**
+    *   Task: Summarize the provided text.
+    *   Constraint: Exactly one sentence.
+    *   Input text: ""Researchers found that a newly discovered species of frog in the Amazon rainforest can change the pattern of its skin color depending on humidity levels, a trait not",True,5,,0.00014
+accounts/fireworks/models/glm-5p1,fireworks,classification1,classification,True,,0.813,2.496,35,182,217,Positive,True,,,8.7e-05
+accounts/fireworks/models/glm-5p1,fireworks,classification2,classification,True,,2.51,7.121,47,184,231,spam,True,,,9.2e-05
+accounts/fireworks/models/glm-5p1,fireworks,classification3,classification,True,,3.373,6.309,31,157,188,Command,True,,,7.5e-05
+accounts/fireworks/models/glm-5p1,fireworks,planning1,planning,True,,1.159,7.703,23,300,323,"1.  **Analyze the Request:**
+    *   **Topic:** Migrate a production database with zero downtime.
+    *   **Format:** 3-step plan.
+    *   **Constraint:** Be brief.
+
+2.  **Deconstruct the Problem (Zero-Downtime DB Migration):**
+    *   How is zero downtime achieved? By keeping the old and new databa",False,3,,0.000129
+accounts/fireworks/models/glm-5p1,fireworks,planning2,planning,True,,0.706,4.0,23,300,323,"1.  **Analyze the Request:**
+    *   **Topic:** Onboarding a new software engineer.
+    *   **Timeframe:** First week.
+    *   **Format:** Simple 3-step plan.
+    *   **Goal:** Provide a clear, actionable, and logical structure for the crucial first week of a new developer.
+
+2.  **Deconstruct the Fi",False,2,,0.000129
+accounts/fireworks/models/glm-5p1,fireworks,planning3,planning,True,,1.97,10.06,20,300,320,"1.  **Understand the Goal:** The user wants a 3-step plan to debug a slow-loading website. The response needs to be concise, actionable, and logically structured.
+
+2.  **Analyze the Problem (Slow Website):** What causes a website to load slowly?
+    *   Network issues (DNS, connection time).
+    *  ",False,3,,0.000128
+accounts/fireworks/models/deepseek-v4-pro,fireworks,math1,math,True,,1.392,3.143,18,138,156,34113,True,,,0.00014
+accounts/fireworks/models/deepseek-v4-pro,fireworks,math2,math,True,,0.909,1.586,24,85,109,125250,True,,,9.8e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,math3,math,True,,0.957,1.874,30,114,144,80,True,,,0.00013
+accounts/fireworks/models/deepseek-v4-pro,fireworks,reasoning1,reasoning,True,,0.617,0.934,28,37,65,yes,True,,,5.8e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,reasoning2,reasoning,True,,1.832,2.414,44,122,166,5,True,,,0.000149
+accounts/fireworks/models/deepseek-v4-pro,fireworks,reasoning3,reasoning,True,,1.976,3.227,29,135,164,no,True,,,0.000148
+accounts/fireworks/models/deepseek-v4-pro,fireworks,coding1,coding,True,,0.796,1.462,24,65,89,9,True,,,8e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,coding2,coding,True,,0.661,1.893,35,91,126,10,True,,,0.000113
+accounts/fireworks/models/deepseek-v4-pro,fireworks,coding3,coding,True,,1.158,1.508,40,59,99,False,True,,,8.9e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,extraction1,extraction,True,,0.784,1.61,43,111,154,"{""name"": ""John"", ""age"": 34}",True,,True,0.000139
+accounts/fireworks/models/deepseek-v4-pro,fireworks,extraction2,extraction,True,,0.767,1.259,38,70,108,"{""email"": ""help@example.com""}",True,,True,9.7e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,extraction3,extraction,True,,0.861,1.587,47,88,135,"{""date"": ""2026-03-05""}",True,,True,0.000121
+accounts/fireworks/models/deepseek-v4-pro,fireworks,summarization1,summarization,True,,0.884,2.556,45,179,224,The city council approved a public transportation budget that funds ten new electric buses and the renovation of three subway stations over the next two years.,True,4,,0.000202
+accounts/fireworks/models/deepseek-v4-pro,fireworks,summarization2,summarization,True,,1.235,2.616,45,135,180,"A newly discovered Amazonian frog alters its skin pattern with humidity, marking the first known instance of this trait in amphibians.",True,5,,0.000162
+accounts/fireworks/models/deepseek-v4-pro,fireworks,classification1,classification,True,,0.983,1.43,34,43,77,positive,True,,,6.9e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,classification2,classification,True,,0.793,1.269,47,56,103,spam,True,,,9.3e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,classification3,classification,True,,0.944,1.342,30,60,90,command,True,,,8.1e-05
+accounts/fireworks/models/deepseek-v4-pro,fireworks,planning1,planning,True,,1.007,4.202,22,300,322,"1. **Initiate continuous replication** – Provision the target database and configure real-time data sync (e.g., change data capture, logical replication) from the source while the old database remains fully operational.  
+2. **Validate and pre-switch test** – Verify data consistency, run integration",True,4,,0.00029
+accounts/fireworks/models/deepseek-v4-pro,fireworks,planning2,planning,True,,0.865,4.186,22,300,322,"### 1. Environment & Access Setup
+- Provision accounts (email, GitHub/GitLab, Slack, project management tools, cloud services).
+- Configure their local dev environment: follow the README to clone repos, install dependencies, run tests, and deploy locally.
+- Pair them with a buddy or mentor for Q&A a",True,4,,0.00029
+accounts/fireworks/models/deepseek-v4-pro,fireworks,planning3,planning,True,,0.686,5.456,19,300,319,"Here’s a straightforward 3-step plan to isolate and fix slow website loading:
+
+**1. Measure and identify the bottlenecks**  
+Use browser DevTools (Network and Performance tabs) or tools like Lighthouse, WebPageTest, and PageSpeed Insights.  
+- Record a load session and note the time-to-first-byte (T",True,4,,0.000287
+accounts/fireworks/models/kimi-k2p6,fireworks,math1,math,True,,1.23,2.466,22,224,246,34113,True,,,7.4e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,math2,math,True,,0.681,1.455,28,153,181,125250,True,,,5.4e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,math3,math,True,,1.046,2.119,34,145,179,80,True,,,5.4e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,reasoning1,reasoning,True,,1.934,2.423,32,72,104,Yes,True,,,3.1e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,reasoning2,reasoning,True,,3.15,3.856,48,105,153,5,True,,,4.6e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,reasoning3,reasoning,True,,1.111,2.284,33,199,232,No.,True,,,7e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,coding1,coding,True,,0.669,1.206,27,97,124,9,True,,,3.7e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,coding2,coding,True,,0.621,1.343,39,125,164,10,True,,,4.9e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,coding3,coding,True,,1.117,2.219,42,125,167,False,True,,,5e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,extraction1,extraction,True,,0.774,3.384,46,285,331,"{""name"": ""John"", ""age"": 34}",True,,True,9.9e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,extraction2,extraction,True,,0.741,2.442,41,265,306,"{""email"": ""help@example.com""}",True,,True,9.2e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,extraction3,extraction,True,,1.052,1.753,48,109,157,"{""date"": ""2026-03-05""}",True,,True,4.7e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,summarization1,summarization,True,,0.742,2.47,49,300,349,"The user wants me to summarize the given text in one sentence.
+
+Original text: ""The city council voted yesterday to approve a new budget for public transportation, allocating funds for ten new electric buses and the renovation of three subway stations over the next two years.""
+
+Key elements:
+- City ",True,4,,0.000105
+accounts/fireworks/models/kimi-k2p6,fireworks,summarization2,summarization,True,,0.809,2.932,50,300,350,"The user wants me to summarize a sentence about a newly discovered frog species into one sentence.
+
+Original: ""Researchers found that a newly discovered species of frog in the Amazon rainforest can change the pattern of its skin color depending on humidity levels, a trait not previously observed in ",True,5,,0.000105
+accounts/fireworks/models/kimi-k2p6,fireworks,classification1,classification,True,,1.101,1.76,38,109,147,Positive,True,,,4.4e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,classification2,classification,True,,0.842,1.546,49,111,160,spam,True,,,4.8e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,classification3,classification,True,,1.24,2.06,34,151,185,command,True,,,5.5e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,planning1,planning,True,,0.712,2.702,26,300,326,"The user wants a 3-step plan to migrate a production database with zero downtime. They want it to be brief.
+
+Key concepts for zero-downtime database migration:
+1. Dual write / shadow writing or replication
+2. Cutover / switching traffic
+3. Decommissioning old system
+
+A standard pattern:
+1. Set up bi",True,4,,9.8e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,planning2,planning,True,,0.612,3.343,26,300,326,"The user wants a simple 3-step plan for onboarding a new software engineer in their first week. It should be concise, practical, and structured into exactly 3 steps. I need to cover the essential first-week elements: setup/logistics, social/cultural integration, and technical/codebase introduction.
+",False,3,,9.8e-05
+accounts/fireworks/models/kimi-k2p6,fireworks,planning3,planning,True,,0.609,2.741,23,300,323,"The user wants a 3-step plan to debug a website that is loading slowly. This is a straightforward technical question about web performance debugging. I should provide a concise, practical, and actionable 3-step plan.
+
+Key considerations:
+1. Each step should be distinct and logical (follow a diagnost",False,3,,9.7e-05
+accounts/fireworks/models/kimi-k2p5,fireworks,math1,math,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-db45429ac1e44c7a92838b77a8a69a2b""}",,0.23,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,math2,math,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-d11bd0dcf73c49b6b38587ddbd661d2a""}",,0.26,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,math3,math,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-2587e85f8e25456a87a3e1722196dea6""}",,0.372,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,reasoning1,reasoning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-6626dceb5bb34c618c37b745f6a13963""}",,0.191,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,reasoning2,reasoning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-2d575864a5454c7996019de71d2790f3""}",,0.216,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,reasoning3,reasoning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-a9172f2b36634f71bb2c50a87679a5e5""}",,0.209,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,coding1,coding,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-153110a318aa4da8953d66376d746aa3""}",,0.211,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,coding2,coding,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-239ab46f7844439382db3f5081624255""}",,0.204,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,coding3,coding,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-c35e525a0f0946a2a6769a749278eaff""}",,0.207,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,extraction1,extraction,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-7c61f38ab4494289b9bd7fc067e37ee0""}",,0.19,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,extraction2,extraction,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-aa9bb8627ec449d6b8c947ccf0d39fdd""}",,0.207,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,extraction3,extraction,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-5a83920323c34cf9b2134aa973165138""}",,0.209,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,summarization1,summarization,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-07f7508282eb4cc9bbb727ebfd2d1aa6""}",,0.197,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,summarization2,summarization,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-eb76a280c12b42a09861fe3507ed22e9""}",,0.258,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,classification1,classification,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-268903ec64ba4052a911a42c4badc3cd""}",,0.248,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,classification2,classification,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-f1ed23ec939345f69a288e317e6f3a5f""}",,0.202,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,classification3,classification,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-5c0a2c66adbf4f63a687baefa8ae2985""}",,0.296,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,planning1,planning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-6fb5b3f6a02249f4b43776981a791c6f""}",,0.218,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,planning2,planning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-2498e289126c4c37bc6b4f67321726a4""}",,0.199,0,0,0,,False,,,0.0
+accounts/fireworks/models/kimi-k2p5,fireworks,planning3,planning,False,"HTTP 500: {""error"":{""message"":""Internal server error"",""param"":null,""code"":""INTERNAL_SERVER_ERROR"",""type"":""error""},""request_id"":""chatcmpl-fb464827b79b41d287eb51bb48a3356b""}",,0.208,0,0,0,,False,,,0.0
+accounts/fireworks/models/glm-5p2,fireworks,math1,math,True,,0.713,2.288,27,225,252,34113,True,,,0.000151
+accounts/fireworks/models/glm-5p2,fireworks,math2,math,True,,1.084,2.277,32,206,238,125250,True,,,0.000143
+accounts/fireworks/models/glm-5p2,fireworks,math3,math,True,,3.004,5.213,38,147,185,80,True,,,0.000111
+accounts/fireworks/models/glm-5p2,fireworks,reasoning1,reasoning,True,,0.846,1.693,36,135,171,Yes.,True,,,0.000103
+accounts/fireworks/models/glm-5p2,fireworks,reasoning2,reasoning,True,,0.804,2.239,52,123,175,5,True,,,0.000105
+accounts/fireworks/models/glm-5p2,fireworks,reasoning3,reasoning,True,,2.645,4.825,37,180,217,No.,True,,,0.00013
+accounts/fireworks/models/glm-5p2,fireworks,coding1,coding,True,,1.062,3.777,31,157,188,9,True,,,0.000113
+accounts/fireworks/models/glm-5p2,fireworks,coding2,coding,True,,1.427,2.89,43,144,187,10,True,,,0.000112
+accounts/fireworks/models/glm-5p2,fireworks,coding3,coding,True,,0.878,1.919,46,135,181,False,True,,,0.000109
+accounts/fireworks/models/glm-5p2,fireworks,extraction1,extraction,True,,3.056,6.024,50,250,300,"{
+  ""name"": ""John"",
+  ""age"": 34
+}",True,,True,0.00018
+accounts/fireworks/models/glm-5p2,fireworks,extraction2,extraction,True,,2.226,7.494,44,177,221,"{""email"": ""help@example.com""}",True,,True,0.000133
+accounts/fireworks/models/glm-5p2,fireworks,extraction3,extraction,True,,1.522,2.927,51,246,297,"{
+  ""date"": ""2026-03-05""
+}",True,,True,0.000178
+accounts/fireworks/models/glm-5p2,fireworks,summarization1,summarization,True,,1.809,16.743,54,300,354,"1.  **Analyze the Request:**
+    *   Task: Summarize the provided text.
+    *   Constraint: Exactly one sentence.
+    *   Input text: ""The city council voted yesterday to approve a new budget for public transportation, allocating funds for ten new electric buses and the renovation of three subway st",True,5,,0.000212
+accounts/fireworks/models/glm-5p2,fireworks,summarization2,summarization,True,,1.458,3.729,56,300,356,"1.  **Analyze the Request:**
+    *   Input text: ""Researchers found that a newly discovered species of frog in the Amazon rainforest can change the pattern of its skin color depending on humidity levels, a trait not previously observed in amphibians.""
+    *   Task: Summarize in one sentence.
+
+2.  **",True,4,,0.000214
+accounts/fireworks/models/glm-5p2,fireworks,classification1,classification,True,,2.864,5.844,42,145,187,Positive,True,,,0.000112
+accounts/fireworks/models/glm-5p2,fireworks,classification2,classification,True,,2.136,4.699,54,184,238,spam,True,,,0.000143
+accounts/fireworks/models/glm-5p2,fireworks,classification3,classification,True,,1.155,3.015,38,157,195,Command,True,,,0.000117
+accounts/fireworks/models/glm-5p2,fireworks,planning1,planning,True,,0.671,13.57,30,300,330,"1.  **Analyze the Request:**
+    *   **Topic:** Migrate a production database with zero downtime.
+    *   **Format:** 3-step plan.
+    *   **Constraint:** Be brief.
+
+2.  **Determine the 3 Steps:**
+    *   *Step 1: Setup & Replication.* Provision the new database, establish continuous data replicatio",False,3,,0.000198
+accounts/fireworks/models/glm-5p2,fireworks,planning2,planning,True,,1.586,5.134,30,300,330,"1.  **Understand the Goal:** The user wants a *simple*, *3-step plan* to onboard a new software engineer during their *first week*.
+
+2.  **Target Audience & Timing:**
+    *   Target: New software engineer.
+    *   Timing: First week (Days 1-5).
+    *   Format: 3 high-level, actionable steps.
+
+3.  **",False,3,,0.000198
+accounts/fireworks/models/glm-5p2,fireworks,planning3,planning,True,,0.771,3.479,27,300,327,"1.  **Understand the Goal:** The user wants a 3-step plan to debug a slow-loading website.
+
+2.  **Identify the Core Concepts of Web Performance Debugging:**
+    *   *Step 1: Measure/Identify the bottleneck.* You can't fix what you can't see. Tools are needed here.
+    *   *Step 2: Analyze the specif",False,3,,0.000196

@@ -1,0 +1,2577 @@
+[
+  {
+    "id": "math1",
+    "category": "math",
+    "prompt": "What is 98 * 63? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6174"
+  },
+  {
+    "id": "math2",
+    "category": "math",
+    "prompt": "What is 78 * 25? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1950"
+  },
+  {
+    "id": "math3",
+    "category": "math",
+    "prompt": "What is 72 * 66? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "4752"
+  },
+  {
+    "id": "math4",
+    "category": "math",
+    "prompt": "What is 88 * 35? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "3080"
+  },
+  {
+    "id": "math5",
+    "category": "math",
+    "prompt": "What is 59 * 63? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "3717"
+  },
+  {
+    "id": "math6",
+    "category": "math",
+    "prompt": "What is 37 * 91? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "3367"
+  },
+  {
+    "id": "math7",
+    "category": "math",
+    "prompt": "What is 24 * 83? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1992"
+  },
+  {
+    "id": "math8",
+    "category": "math",
+    "prompt": "What is 18 * 99? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1782"
+  },
+  {
+    "id": "math9",
+    "category": "math",
+    "prompt": "What is 35 * 94? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "3290"
+  },
+  {
+    "id": "math10",
+    "category": "math",
+    "prompt": "What is 85 * 17? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1445"
+  },
+  {
+    "id": "math11",
+    "category": "math",
+    "prompt": "What is 50 * 57? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2850"
+  },
+  {
+    "id": "math12",
+    "category": "math",
+    "prompt": "What is 26 * 84? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2184"
+  },
+  {
+    "id": "math13",
+    "category": "math",
+    "prompt": "What is 20 * 64? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1280"
+  },
+  {
+    "id": "math14",
+    "category": "math",
+    "prompt": "What is 79 * 91? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7189"
+  },
+  {
+    "id": "math15",
+    "category": "math",
+    "prompt": "What is 53 * 92? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "4876"
+  },
+  {
+    "id": "math16",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 391? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "76636"
+  },
+  {
+    "id": "math17",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 112? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6328"
+  },
+  {
+    "id": "math18",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 359? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "64620"
+  },
+  {
+    "id": "math19",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 52? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1378"
+  },
+  {
+    "id": "math20",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 138? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9591"
+  },
+  {
+    "id": "math21",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 204? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "20910"
+  },
+  {
+    "id": "math22",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 97? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "4753"
+  },
+  {
+    "id": "math23",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 480? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "115440"
+  },
+  {
+    "id": "math24",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 467? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "109278"
+  },
+  {
+    "id": "math25",
+    "category": "math",
+    "prompt": "What is the sum of all integers from 1 to 78? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "3081"
+  },
+  {
+    "id": "math26",
+    "category": "math",
+    "prompt": "A car travels 60 miles in 90 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "40"
+  },
+  {
+    "id": "math27",
+    "category": "math",
+    "prompt": "A car travels 100 miles in 60 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "100"
+  },
+  {
+    "id": "math28",
+    "category": "math",
+    "prompt": "A car travels 100 miles in 60 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "100"
+  },
+  {
+    "id": "math29",
+    "category": "math",
+    "prompt": "A car travels 45 miles in 45 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "60"
+  },
+  {
+    "id": "math30",
+    "category": "math",
+    "prompt": "A car travels 108 miles in 90 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "72"
+  },
+  {
+    "id": "math31",
+    "category": "math",
+    "prompt": "A car travels 120 miles in 90 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "80"
+  },
+  {
+    "id": "math32",
+    "category": "math",
+    "prompt": "A car travels 40 miles in 30 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "80"
+  },
+  {
+    "id": "math33",
+    "category": "math",
+    "prompt": "A car travels 60 miles in 45 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "80"
+  },
+  {
+    "id": "math34",
+    "category": "math",
+    "prompt": "A car travels 40 miles in 30 minutes. What is its speed in miles per hour? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "80"
+  },
+  {
+    "id": "math35",
+    "category": "math",
+    "prompt": "What is 50% of 348? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "174"
+  },
+  {
+    "id": "math36",
+    "category": "math",
+    "prompt": "What is 10% of 351? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "35.1"
+  },
+  {
+    "id": "math37",
+    "category": "math",
+    "prompt": "What is 25% of 84? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "21"
+  },
+  {
+    "id": "math38",
+    "category": "math",
+    "prompt": "What is 25% of 396? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "99"
+  },
+  {
+    "id": "math39",
+    "category": "math",
+    "prompt": "What is 50% of 352? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "176"
+  },
+  {
+    "id": "math40",
+    "category": "math",
+    "prompt": "What is 10% of 49? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "4.9"
+  },
+  {
+    "id": "math41",
+    "category": "math",
+    "prompt": "What is 75% of 143? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "107.25"
+  },
+  {
+    "id": "math42",
+    "category": "math",
+    "prompt": "What is 20% of 344? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "68.8"
+  },
+  {
+    "id": "math43",
+    "category": "math",
+    "prompt": "What is 50% of 394? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "197"
+  },
+  {
+    "id": "math44",
+    "category": "math",
+    "prompt": "If 8x + 18 = 66, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "math45",
+    "category": "math",
+    "prompt": "If 6x + 19 = 49, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "5"
+  },
+  {
+    "id": "math46",
+    "category": "math",
+    "prompt": "If 6x + 13 = 67, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9"
+  },
+  {
+    "id": "math47",
+    "category": "math",
+    "prompt": "If 8x + 10 = 90, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "10"
+  },
+  {
+    "id": "math48",
+    "category": "math",
+    "prompt": "If 9x + 10 = 100, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "10"
+  },
+  {
+    "id": "math49",
+    "category": "math",
+    "prompt": "If 2x + 7 = 37, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "15"
+  },
+  {
+    "id": "math50",
+    "category": "math",
+    "prompt": "If 7x + 18 = 74, what is x? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "8"
+  },
+  {
+    "id": "coding1",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('benchmark')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9"
+  },
+  {
+    "id": "coding2",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('routing')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7"
+  },
+  {
+    "id": "coding3",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('hackathon')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9"
+  },
+  {
+    "id": "coding4",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('extraction')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "10"
+  },
+  {
+    "id": "coding5",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('python')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "coding6",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('latency')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7"
+  },
+  {
+    "id": "coding7",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('benchmark')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9"
+  },
+  {
+    "id": "coding8",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('extraction')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "10"
+  },
+  {
+    "id": "coding9",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('algorithm')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "9"
+  },
+  {
+    "id": "coding10",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('routing')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7"
+  },
+  {
+    "id": "coding11",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('latency')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7"
+  },
+  {
+    "id": "coding12",
+    "category": "coding",
+    "prompt": "In Python, what does print(len('routing')) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "7"
+  },
+  {
+    "id": "coding13",
+    "category": "coding",
+    "prompt": "In Python: x = [18, 17, 8, 10, 19]; x.append(5); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "77"
+  },
+  {
+    "id": "coding14",
+    "category": "coding",
+    "prompt": "In Python: x = [9, 8, 18]; x.append(11); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "46"
+  },
+  {
+    "id": "coding15",
+    "category": "coding",
+    "prompt": "In Python: x = [10, 17, 2, 1]; x.append(12); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "42"
+  },
+  {
+    "id": "coding16",
+    "category": "coding",
+    "prompt": "In Python: x = [2, 20, 6]; x.append(12); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "40"
+  },
+  {
+    "id": "coding17",
+    "category": "coding",
+    "prompt": "In Python: x = [11, 3, 20, 1, 12]; x.append(19); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "66"
+  },
+  {
+    "id": "coding18",
+    "category": "coding",
+    "prompt": "In Python: x = [12, 3, 14, 18]; x.append(17); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "64"
+  },
+  {
+    "id": "coding19",
+    "category": "coding",
+    "prompt": "In Python: x = [4, 17, 10, 12, 18]; x.append(13); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "74"
+  },
+  {
+    "id": "coding20",
+    "category": "coding",
+    "prompt": "In Python: x = [10, 5, 7]; x.append(11); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "33"
+  },
+  {
+    "id": "coding21",
+    "category": "coding",
+    "prompt": "In Python: x = [12, 12, 10, 13]; x.append(15); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "62"
+  },
+  {
+    "id": "coding22",
+    "category": "coding",
+    "prompt": "In Python: x = [6, 12, 16]; x.append(7); print(sum(x)). What is printed? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "41"
+  },
+  {
+    "id": "coding23",
+    "category": "coding",
+    "prompt": "In Python, what does print('algorithm'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "ALGORITHM"
+  },
+  {
+    "id": "coding24",
+    "category": "coding",
+    "prompt": "In Python, what does print('hackathon'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "HACKATHON"
+  },
+  {
+    "id": "coding25",
+    "category": "coding",
+    "prompt": "In Python, what does print('token'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "TOKEN"
+  },
+  {
+    "id": "coding26",
+    "category": "coding",
+    "prompt": "In Python, what does print('algorithm'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "ALGORITHM"
+  },
+  {
+    "id": "coding27",
+    "category": "coding",
+    "prompt": "In Python, what does print('algorithm'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "ALGORITHM"
+  },
+  {
+    "id": "coding28",
+    "category": "coding",
+    "prompt": "In Python, what does print('hackathon'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "HACKATHON"
+  },
+  {
+    "id": "coding29",
+    "category": "coding",
+    "prompt": "In Python, what does print('routing'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "ROUTING"
+  },
+  {
+    "id": "coding30",
+    "category": "coding",
+    "prompt": "In Python, what does print('latency'.upper()) output? Answer with only the word.",
+    "scoring_method": "exact",
+    "expected": "LATENCY"
+  },
+  {
+    "id": "coding31",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([2, 1, 21, 4, 10, 18])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1"
+  },
+  {
+    "id": "coding32",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([19, 29, 16, 2])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2"
+  },
+  {
+    "id": "coding33",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([22, 20, 2, 29])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2"
+  },
+  {
+    "id": "coding34",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([14, 25, 2, 11])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2"
+  },
+  {
+    "id": "coding35",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([28, 2, 15, 26, 20, 19])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "2"
+  },
+  {
+    "id": "coding36",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([21, 29, 14, 6, 20, 20])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "coding37",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([13, 18, 29, 18, 6])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "coding38",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([19, 18, 18, 19, 6, 15])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "coding39",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([6, 11, 8, 16, 15, 18])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "6"
+  },
+  {
+    "id": "coding40",
+    "category": "coding",
+    "prompt": "In Python, what does print(sorted([13, 17, 5, 19, 1])[0]) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "1"
+  },
+  {
+    "id": "coding41",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [7, 4, 3, 4])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "90"
+  },
+  {
+    "id": "coding42",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [6, 3, 10, 4, 2])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "165"
+  },
+  {
+    "id": "coding43",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [2, 1, 2, 10])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "109"
+  },
+  {
+    "id": "coding44",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [7, 3, 4, 1, 7])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "124"
+  },
+  {
+    "id": "coding45",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [3, 3, 6])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "54"
+  },
+  {
+    "id": "coding46",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [4, 3, 3, 5, 2])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "63"
+  },
+  {
+    "id": "coding47",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [8, 4, 6])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "116"
+  },
+  {
+    "id": "coding48",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [8, 7, 8])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "177"
+  },
+  {
+    "id": "coding49",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [4, 6, 9, 5, 1])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "159"
+  },
+  {
+    "id": "coding50",
+    "category": "coding",
+    "prompt": "In Python, what does print(sum(i*i for i in [2, 10, 10])) output? Answer with only the number.",
+    "scoring_method": "exact",
+    "expected": "204"
+  },
+  {
+    "id": "reasoning1",
+    "category": "reasoning",
+    "prompt": "Henry is older than Emma. Emma is older than Carol. Is Henry older than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning2",
+    "category": "reasoning",
+    "prompt": "Bob is older than Grace. Grace is older than Frank. Is Bob older than Frank? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning3",
+    "category": "reasoning",
+    "prompt": "Emma is older than Bob. Bob is older than Carol. Is Emma older than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning4",
+    "category": "reasoning",
+    "prompt": "David is older than Emma. Emma is older than Bob. Is David older than Bob? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning5",
+    "category": "reasoning",
+    "prompt": "David is older than Alice. Alice is older than Emma. Is David older than Emma? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning6",
+    "category": "reasoning",
+    "prompt": "David is older than Frank. Frank is older than Bob. Is David older than Bob? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning7",
+    "category": "reasoning",
+    "prompt": "Frank is older than Alice. Alice is older than Emma. Is Frank older than Emma? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning8",
+    "category": "reasoning",
+    "prompt": "Henry is older than Bob. Bob is older than Carol. Is Henry older than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning9",
+    "category": "reasoning",
+    "prompt": "Carol is older than Grace. Grace is older than Henry. Is Carol older than Henry? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning10",
+    "category": "reasoning",
+    "prompt": "Grace is older than Alice. Alice is older than Henry. Is Grace older than Henry? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning11",
+    "category": "reasoning",
+    "prompt": "David is older than Frank. Frank is older than Grace. Is David older than Grace? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning12",
+    "category": "reasoning",
+    "prompt": "Frank is older than Bob. Bob is older than David. Is Frank older than David? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning13",
+    "category": "reasoning",
+    "prompt": "Alice is older than Bob. Bob is older than Grace. Is Alice older than Grace? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning14",
+    "category": "reasoning",
+    "prompt": "Carol is older than Grace. Grace is older than David. Is Carol older than David? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning15",
+    "category": "reasoning",
+    "prompt": "Alice is older than David. David is older than Carol. Is Alice older than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "yes"
+  },
+  {
+    "id": "reasoning16",
+    "category": "reasoning",
+    "prompt": "Henry is taller than Frank. Frank is taller than Bob. Is Bob taller than Henry? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning17",
+    "category": "reasoning",
+    "prompt": "Alice is taller than Henry. Henry is taller than Frank. Is Frank taller than Alice? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning18",
+    "category": "reasoning",
+    "prompt": "Frank is taller than Bob. Bob is taller than Carol. Is Carol taller than Frank? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning19",
+    "category": "reasoning",
+    "prompt": "Carol is taller than Bob. Bob is taller than Frank. Is Frank taller than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning20",
+    "category": "reasoning",
+    "prompt": "Alice is taller than Carol. Carol is taller than Grace. Is Grace taller than Alice? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning21",
+    "category": "reasoning",
+    "prompt": "Alice is taller than Emma. Emma is taller than Frank. Is Frank taller than Alice? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning22",
+    "category": "reasoning",
+    "prompt": "Alice is taller than Henry. Henry is taller than Bob. Is Bob taller than Alice? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning23",
+    "category": "reasoning",
+    "prompt": "Bob is taller than Grace. Grace is taller than Alice. Is Alice taller than Bob? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning24",
+    "category": "reasoning",
+    "prompt": "Carol is taller than Alice. Alice is taller than David. Is David taller than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning25",
+    "category": "reasoning",
+    "prompt": "Carol is taller than Emma. Emma is taller than Henry. Is Henry taller than Carol? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning26",
+    "category": "reasoning",
+    "prompt": "All cars are animals. Some animals are pets. Can we conclude that all cars are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning27",
+    "category": "reasoning",
+    "prompt": "All birds are animals. Some animals are pets. Can we conclude that all birds are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning28",
+    "category": "reasoning",
+    "prompt": "All dogs are animals. Some animals are pets. Can we conclude that all dogs are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning29",
+    "category": "reasoning",
+    "prompt": "All trees are animals. Some animals are pets. Can we conclude that all trees are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning30",
+    "category": "reasoning",
+    "prompt": "All dogs are animals. Some animals are pets. Can we conclude that all dogs are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning31",
+    "category": "reasoning",
+    "prompt": "All trees are animals. Some animals are pets. Can we conclude that all trees are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning32",
+    "category": "reasoning",
+    "prompt": "All dogs are animals. Some animals are pets. Can we conclude that all dogs are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning33",
+    "category": "reasoning",
+    "prompt": "All dogs are animals. Some animals are pets. Can we conclude that all dogs are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning34",
+    "category": "reasoning",
+    "prompt": "All dogs are animals. Some animals are pets. Can we conclude that all dogs are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning35",
+    "category": "reasoning",
+    "prompt": "All cats are animals. Some animals are pets. Can we conclude that all cats are pets? Answer yes or no only.",
+    "scoring_method": "contains",
+    "expected": "no"
+  },
+  {
+    "id": "reasoning36",
+    "category": "reasoning",
+    "prompt": "David is shorter than Bob. Grace is shorter than David. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Grace"
+  },
+  {
+    "id": "reasoning37",
+    "category": "reasoning",
+    "prompt": "Grace is shorter than David. Emma is shorter than Grace. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Emma"
+  },
+  {
+    "id": "reasoning38",
+    "category": "reasoning",
+    "prompt": "Emma is shorter than Frank. Carol is shorter than Emma. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Carol"
+  },
+  {
+    "id": "reasoning39",
+    "category": "reasoning",
+    "prompt": "Bob is shorter than Alice. Grace is shorter than Bob. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Grace"
+  },
+  {
+    "id": "reasoning40",
+    "category": "reasoning",
+    "prompt": "Henry is shorter than Bob. Carol is shorter than Henry. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Carol"
+  },
+  {
+    "id": "reasoning41",
+    "category": "reasoning",
+    "prompt": "Grace is shorter than Alice. Emma is shorter than Grace. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Emma"
+  },
+  {
+    "id": "reasoning42",
+    "category": "reasoning",
+    "prompt": "Alice is shorter than Grace. Frank is shorter than Alice. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Frank"
+  },
+  {
+    "id": "reasoning43",
+    "category": "reasoning",
+    "prompt": "Alice is shorter than Grace. Carol is shorter than Alice. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Carol"
+  },
+  {
+    "id": "reasoning44",
+    "category": "reasoning",
+    "prompt": "David is shorter than Emma. Grace is shorter than David. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Grace"
+  },
+  {
+    "id": "reasoning45",
+    "category": "reasoning",
+    "prompt": "David is shorter than Carol. Emma is shorter than David. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Emma"
+  },
+  {
+    "id": "reasoning46",
+    "category": "reasoning",
+    "prompt": "Frank is shorter than Henry. Alice is shorter than Frank. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Alice"
+  },
+  {
+    "id": "reasoning47",
+    "category": "reasoning",
+    "prompt": "Emma is shorter than Grace. Frank is shorter than Emma. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Frank"
+  },
+  {
+    "id": "reasoning48",
+    "category": "reasoning",
+    "prompt": "Emma is shorter than Alice. Bob is shorter than Emma. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Bob"
+  },
+  {
+    "id": "reasoning49",
+    "category": "reasoning",
+    "prompt": "Carol is shorter than Grace. Bob is shorter than Carol. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Bob"
+  },
+  {
+    "id": "reasoning50",
+    "category": "reasoning",
+    "prompt": "Bob is shorter than Alice. Carol is shorter than Bob. Who is the shortest? Answer with only the name.",
+    "scoring_method": "contains",
+    "expected": "Carol"
+  },
+  {
+    "id": "extraction1",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Omar is 42 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Omar",
+      "age": 42
+    }
+  },
+  {
+    "id": "extraction2",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Priya is 46 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Priya",
+      "age": 46
+    }
+  },
+  {
+    "id": "extraction3",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Mike is 42 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Mike",
+      "age": 42
+    }
+  },
+  {
+    "id": "extraction4",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Sara is 57 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Sara",
+      "age": 57
+    }
+  },
+  {
+    "id": "extraction5",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Lena is 62 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Lena",
+      "age": 62
+    }
+  },
+  {
+    "id": "extraction6",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Omar is 68 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Omar",
+      "age": 68
+    }
+  },
+  {
+    "id": "extraction7",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Lena is 50 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Lena",
+      "age": 50
+    }
+  },
+  {
+    "id": "extraction8",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Omar is 24 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Omar",
+      "age": 24
+    }
+  },
+  {
+    "id": "extraction9",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"John is 42 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "John",
+      "age": 42
+    }
+  },
+  {
+    "id": "extraction10",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Nina is 24 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Nina",
+      "age": 24
+    }
+  },
+  {
+    "id": "extraction11",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"John is 52 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "John",
+      "age": 52
+    }
+  },
+  {
+    "id": "extraction12",
+    "category": "extraction",
+    "prompt": "Extract the name and age from this sentence as JSON with keys \"name\" and \"age\": \"Omar is 40 years old.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Omar",
+      "age": 40
+    }
+  },
+  {
+    "id": "extraction13",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to omar@example.com for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "omar@example.com"
+    }
+  },
+  {
+    "id": "extraction14",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to sara@mail.org for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "sara@mail.org"
+    }
+  },
+  {
+    "id": "extraction15",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to omar@mail.org for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "omar@mail.org"
+    }
+  },
+  {
+    "id": "extraction16",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to nina@corp.io for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "nina@corp.io"
+    }
+  },
+  {
+    "id": "extraction17",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to tom@test.net for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "tom@test.net"
+    }
+  },
+  {
+    "id": "extraction18",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to tom@corp.io for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "tom@corp.io"
+    }
+  },
+  {
+    "id": "extraction19",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to sara@test.net for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "sara@test.net"
+    }
+  },
+  {
+    "id": "extraction20",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to sara@test.net for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "sara@test.net"
+    }
+  },
+  {
+    "id": "extraction21",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to nina@corp.io for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "nina@corp.io"
+    }
+  },
+  {
+    "id": "extraction22",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to nina@test.net for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "nina@test.net"
+    }
+  },
+  {
+    "id": "extraction23",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to lena@example.com for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "lena@example.com"
+    }
+  },
+  {
+    "id": "extraction24",
+    "category": "extraction",
+    "prompt": "Extract the email address from this text as JSON with key \"email\": \"Reach out to nina@test.net for details.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "email": "nina@test.net"
+    }
+  },
+  {
+    "id": "extraction25",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on March 16, 2027.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2027-03-16"
+    }
+  },
+  {
+    "id": "extraction26",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on December 6, 2026.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "extraction27",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on June 4, 2027.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2027-06-04"
+    }
+  },
+  {
+    "id": "extraction28",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on September 3, 2026.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2026-09-03"
+    }
+  },
+  {
+    "id": "extraction29",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on September 10, 2026.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2026-09-10"
+    }
+  },
+  {
+    "id": "extraction30",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on June 8, 2027.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2027-06-08"
+    }
+  },
+  {
+    "id": "extraction31",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on January 12, 2025.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2025-01-12"
+    }
+  },
+  {
+    "id": "extraction32",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on January 12, 2024.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2024-01-12"
+    }
+  },
+  {
+    "id": "extraction33",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on January 1, 2024.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2024-01-01"
+    }
+  },
+  {
+    "id": "extraction34",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on December 26, 2027.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2027-12-26"
+    }
+  },
+  {
+    "id": "extraction35",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on December 7, 2025.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2025-12-07"
+    }
+  },
+  {
+    "id": "extraction36",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on March 10, 2025.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2025-03-10"
+    }
+  },
+  {
+    "id": "extraction37",
+    "category": "extraction",
+    "prompt": "Extract the date as JSON with key \"date\" in YYYY-MM-DD format: \"The event is on December 4, 2024.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "date": "2024-12-04"
+    }
+  },
+  {
+    "id": "extraction38",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Mike recently moved to Oslo.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Mike",
+      "city": "Oslo"
+    }
+  },
+  {
+    "id": "extraction39",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Nina recently moved to Delhi.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Nina",
+      "city": "Delhi"
+    }
+  },
+  {
+    "id": "extraction40",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Lena recently moved to Lima.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Lena",
+      "city": "Lima"
+    }
+  },
+  {
+    "id": "extraction41",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Nina recently moved to Cairo.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Nina",
+      "city": "Cairo"
+    }
+  },
+  {
+    "id": "extraction42",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Mike recently moved to Berlin.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Mike",
+      "city": "Berlin"
+    }
+  },
+  {
+    "id": "extraction43",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Tom recently moved to Berlin.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Tom",
+      "city": "Berlin"
+    }
+  },
+  {
+    "id": "extraction44",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Sara recently moved to Tokyo.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Sara",
+      "city": "Tokyo"
+    }
+  },
+  {
+    "id": "extraction45",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Omar recently moved to Lima.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Omar",
+      "city": "Lima"
+    }
+  },
+  {
+    "id": "extraction46",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Nina recently moved to Delhi.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Nina",
+      "city": "Delhi"
+    }
+  },
+  {
+    "id": "extraction47",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"John recently moved to Boston.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "John",
+      "city": "Boston"
+    }
+  },
+  {
+    "id": "extraction48",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"John recently moved to Tokyo.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "John",
+      "city": "Tokyo"
+    }
+  },
+  {
+    "id": "extraction49",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"Mike recently moved to Rome.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "Mike",
+      "city": "Rome"
+    }
+  },
+  {
+    "id": "extraction50",
+    "category": "extraction",
+    "prompt": "Extract the name and city as JSON with keys \"name\" and \"city\": \"John recently moved to Berlin.\" Respond with only the JSON object.",
+    "scoring_method": "json_fields",
+    "expected": {
+      "name": "John",
+      "city": "Berlin"
+    }
+  },
+  {
+    "id": "classification1",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Amazing quality, so happy.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification2",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Best purchase ever, highly recommend.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification3",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"This made my day, fantastic service.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification4",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"This made my day, fantastic service.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification5",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"I absolutely loved this!\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification6",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"I absolutely loved this!\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification7",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Best purchase ever, highly recommend.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification8",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Amazing quality, so happy.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification9",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Best purchase ever, highly recommend.\"",
+    "scoring_method": "contains",
+    "expected": "positive"
+  },
+  {
+    "id": "classification10",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Worst product I have ever bought.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification11",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"This was a terrible experience.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification12",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Completely disappointed, do not buy.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification13",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Worst product I have ever bought.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification14",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Awful service, I want a refund.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification15",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Worst product I have ever bought.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification16",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"This was a terrible experience.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification17",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"Worst product I have ever bought.\"",
+    "scoring_method": "contains",
+    "expected": "negative"
+  },
+  {
+    "id": "classification18",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The meeting is scheduled for noon.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification19",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"It is a standard model with basic features.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification20",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The meeting is scheduled for noon.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification21",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The meeting is scheduled for noon.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification22",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The item is grey and weighs two kilograms.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification23",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The package arrived on Tuesday.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification24",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The package arrived on Tuesday.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification25",
+    "category": "classification",
+    "prompt": "Classify the sentiment as positive, negative, or neutral. Answer with only one word.\nText: \"The meeting is scheduled for noon.\"",
+    "scoring_method": "contains",
+    "expected": "neutral"
+  },
+  {
+    "id": "classification26",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"You have been selected for a free vacation, reply YES!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification27",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Congratulations! You won a free prize, click now!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification28",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Congratulations! You won a free prize, click now!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification29",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Congratulations! You won a free prize, click now!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification30",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"You have been selected for a free vacation, reply YES!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification31",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"URGENT: claim your $500 reward today!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification32",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"URGENT: claim your $500 reward today!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification33",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"URGENT: claim your $500 reward today!\"",
+    "scoring_method": "contains",
+    "expected": "spam"
+  },
+  {
+    "id": "classification34",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Thanks for your help yesterday, much appreciated.\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification35",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Hi, can we reschedule our call to 3pm?\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification36",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Please find the report attached.\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification37",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Thanks for your help yesterday, much appreciated.\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification38",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Hi, can we reschedule our call to 3pm?\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification39",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Thanks for your help yesterday, much appreciated.\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification40",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Hi, can we reschedule our call to 3pm?\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification41",
+    "category": "classification",
+    "prompt": "Classify this message as spam or not spam. Answer with only 'spam' or 'not spam'.\nMessage: \"Please find the report attached.\"",
+    "scoring_method": "contains",
+    "expected": "not spam"
+  },
+  {
+    "id": "classification42",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Where are you going?\"",
+    "scoring_method": "contains",
+    "expected": "question"
+  },
+  {
+    "id": "classification43",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"I like coffee.\"",
+    "scoring_method": "contains",
+    "expected": "statement"
+  },
+  {
+    "id": "classification44",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"I like coffee.\"",
+    "scoring_method": "contains",
+    "expected": "statement"
+  },
+  {
+    "id": "classification45",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Where are you going?\"",
+    "scoring_method": "contains",
+    "expected": "question"
+  },
+  {
+    "id": "classification46",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Close the window.\"",
+    "scoring_method": "contains",
+    "expected": "command"
+  },
+  {
+    "id": "classification47",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"What time is it?\"",
+    "scoring_method": "contains",
+    "expected": "question"
+  },
+  {
+    "id": "classification48",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"The sky is blue.\"",
+    "scoring_method": "contains",
+    "expected": "statement"
+  },
+  {
+    "id": "classification49",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Close the window.\"",
+    "scoring_method": "contains",
+    "expected": "command"
+  },
+  {
+    "id": "classification50",
+    "category": "classification",
+    "prompt": "Classify this sentence as a question, statement, or command. Answer with only one word.\nSentence: \"Where are you going?\"",
+    "scoring_method": "contains",
+    "expected": "question"
+  },
+  {
+    "id": "summarization1",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that beetle populations have grown by 10 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization2",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of fish that can change color based on light levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization3",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that daily exercise improves memory retention in adults over 29 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization4",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of beetle that can change color based on temperature levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization5",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 4 new offices, creating 8 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization6",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that beetle populations have grown by 33 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization7",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 34 new electric buses and the renovation of 3 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization8",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that daily exercise improves memory retention in adults over 35 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization9",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 23 new electric buses and the renovation of 10 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization10",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that frog populations have grown by 25 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization11",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 11 new electric buses and the renovation of 7 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization12",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that daily exercise improves memory retention in adults over 39 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization13",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 9 new offices, creating 33 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization14",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of fish that can change color based on humidity levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization15",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 34 new electric buses and the renovation of 10 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization16",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that lizard populations have grown by 11 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization17",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 34 new electric buses and the renovation of 7 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization18",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that reading improves memory retention in adults over 8 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization19",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of beetle that can change color based on humidity levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization20",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 18 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization21",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 12 new offices, creating 11 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization22",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 21 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization23",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that daily exercise improves memory retention in adults over 7 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization24",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 16 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization25",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 9 new offices, creating 14 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization26",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 8 new offices, creating 23 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization27",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 9 new offices, creating 16 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization28",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 11 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization29",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of beetle that can change color based on temperature levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization30",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 3 new electric buses and the renovation of 3 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization31",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 28 new electric buses and the renovation of 9 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization32",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 4 new offices, creating 21 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization33",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that reading improves memory retention in adults over 27 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization34",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 9 new offices, creating 35 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization35",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that frog populations have grown by 4 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization36",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 25 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization37",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The company announced it will open 11 new offices, creating 26 jobs across the region.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization38",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that lizard populations have grown by 25 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization39",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that frog populations have grown by 31 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization40",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 27 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization41",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 31 new electric buses and the renovation of 2 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization42",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that frog populations have grown by 9 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization43",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 24 new electric buses and the renovation of 4 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization44",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that reading improves memory retention in adults over 15 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization45",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that fish populations have grown by 25 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization46",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Scientists reported that frog populations have grown by 7 percent following conservation efforts.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization47",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"The city council approved funding for 38 new electric buses and the renovation of 7 subway stations.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization48",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"Researchers discovered a species of fish that can change color based on light levels.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization49",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that meditation improves memory retention in adults over 21 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "summarization50",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: \"A new study found that reading improves memory retention in adults over 4 weeks.\"",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning1",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to migrate a production database with zero downtime.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning2",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to onboard a new software engineer in their first week.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning3",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to debug a website that is loading slowly.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning4",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to launch a mobile app to the app store.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning5",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to reduce cloud infrastructure costs.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning6",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to set up continuous integration for a small team.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning7",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to recover from a data breach.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning8",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to plan a product launch.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning9",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to improve test coverage on a legacy codebase.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning10",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to organize a remote team offsite.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning11",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to migrate a production database with zero downtime.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning12",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to onboard a new software engineer in their first week.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning13",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to debug a website that is loading slowly.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning14",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to launch a mobile app to the app store.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning15",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to reduce cloud infrastructure costs.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning16",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to set up continuous integration for a small team.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning17",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to recover from a data breach.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning18",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to plan a product launch.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning19",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to improve test coverage on a legacy codebase.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning20",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to organize a remote team offsite.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning21",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to migrate a production database with zero downtime.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning22",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to onboard a new software engineer in their first week.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning23",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to debug a website that is loading slowly.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning24",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to launch a mobile app to the app store.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning25",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to reduce cloud infrastructure costs.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning26",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to set up continuous integration for a small team.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning27",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to recover from a data breach.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning28",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to plan a product launch.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning29",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to improve test coverage on a legacy codebase.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning30",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to organize a remote team offsite.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning31",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to migrate a production database with zero downtime.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning32",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to onboard a new software engineer in their first week.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning33",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to debug a website that is loading slowly.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning34",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to launch a mobile app to the app store.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning35",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to reduce cloud infrastructure costs.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning36",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to set up continuous integration for a small team.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning37",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to recover from a data breach.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning38",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to plan a product launch.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning39",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to improve test coverage on a legacy codebase.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning40",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to organize a remote team offsite.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning41",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to migrate a production database with zero downtime.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning42",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to onboard a new software engineer in their first week.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning43",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to debug a website that is loading slowly.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning44",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to launch a mobile app to the app store.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning45",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to reduce cloud infrastructure costs.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning46",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to set up continuous integration for a small team.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning47",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to recover from a data breach.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning48",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to plan a product launch.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning49",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to improve test coverage on a legacy codebase.",
+    "scoring_method": "judge",
+    "expected": null
+  },
+  {
+    "id": "planning50",
+    "category": "planning",
+    "prompt": "Give a brief 3-step plan to organize a remote team offsite.",
+    "scoring_method": "judge",
+    "expected": null
+  }
+]

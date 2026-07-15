@@ -1,0 +1,38 @@
+[
+  {
+    "task_id": "t1",
+    "decision": "local",
+    "model_used": "qwen2.5:7b",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 225,
+    "fireworks_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "latency_s": 2.48,
+    "answer": "The capital of France is Paris."
+  },
+  {
+    "task_id": "t2",
+    "decision": "local",
+    "model_used": "qwen2.5:7b",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 225,
+    "fireworks_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "latency_s": 2.02,
+    "answer": "408"
+  },
+  {
+    "task_id": "t3",
+    "decision": "local",
+    "model_used": "qwen2.5:7b",
+    "confidence": 10,
+    "correct": true,
+    "local_tokens": 257,
+    "fireworks_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "latency_s": 4.93,
+    "answer": "A binary search tree is a binary tree where each node's key is greater than the keys in its left subtree and less than the keys in its right subtree."
+  }
+]
